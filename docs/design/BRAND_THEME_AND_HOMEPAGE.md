@@ -20,10 +20,43 @@ Use green/white as brand base with richer premium accents.
 - `--color-text-600: #4A4A4A`
 - `--color-border: #DDE8DD`
 
+## Global Theme File Structure
+Keep theme files separate so color changes can be done centrally later.
+
+- `src/styles/tokens.css`:
+  - All CSS variables (colors, spacing, typography, radius, shadows).
+- `src/styles/theme.css`:
+  - Semantic variable mapping (brand/default/future dark/high-contrast themes).
+- `src/styles/global.css`:
+  - Base reset and global element styles using semantic variables only.
+- `src/styles/components/*.css`:
+  - Component styles must consume variables, no hardcoded hex values.
+
+## CSS Variable Rule (Mandatory)
+1. All colors must come from CSS variables.
+2. No direct hex/rgb/hsl values inside component/page CSS.
+3. Theme switching should require changing token values only.
+4. Typography sizes should be variable-based and reused across pages.
+
 ## Typography
 - Headings: `Playfair Display` or `Merriweather` (premium editorial look).
 - Body/UI: `Source Sans 3` or `Nunito Sans`.
 - Keep consistent type scale across desktop and mobile.
+
+## Standard Font Size Scale
+Use these as default standards across the site.
+
+- `--font-size-page-title: 40px` (desktop), `32px` (tablet), `28px` (mobile)
+- `--font-size-page-subtitle: 24px` (desktop), `20px` (tablet), `18px` (mobile)
+- `--font-size-section-title: 32px` (desktop), `26px` (tablet), `22px` (mobile)
+- `--font-size-section-subtitle: 20px` (desktop), `18px` (tablet), `16px` (mobile)
+- `--font-size-body: 16px`
+- `--font-size-small: 14px`
+
+Suggested line heights:
+- Titles: `1.2`
+- Subtitles: `1.35`
+- Body: `1.6`
 
 ## Homepage Slider Requirements
 1. 3-5 slides max.

@@ -1,0 +1,48 @@
+:root {
+  --color-primary-700: #1b5e20;
+  --color-primary-600: #2e7d32;
+  --color-primary-400: #66bb6a;
+  --color-accent-gold: #c8a24d;
+  --color-accent-ivory: #f8f6ee;
+  --color-bg: #ffffff;
+  --color-surface: #f3faf2;
+  --color-text-900: #1a1a1a;
+  --color-text-600: #4a4a4a;
+  --color-border: #dde8dd;
+
+  --font-size-page-title: 40px;
+  --font-size-page-subtitle: 24px;
+  --font-size-section-title: 32px;
+  --font-size-section-subtitle: 20px;
+  --font-size-body: 16px;
+  --font-size-small: 14px;
+
+  --line-height-title: 1.2;
+  --line-height-subtitle: 1.35;
+  --line-height-body: 1.6;
+
+  --radius-md: 10px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-6: 24px;
+  --space-8: 32px;
+}
+
+@media (max-width: 1024px) {
+  :root {
+    --font-size-page-title: 32px;
+    --font-size-page-subtitle: 20px;
+    --font-size-section-title: 26px;
+    --font-size-section-subtitle: 18px;
+  }
+}
+
+@media (max-width: 640px) {
+  :root {
+    --font-size-page-title: 28px;
+    --font-size-page-subtitle: 18px;
+    --font-size-section-title: 22px;
+    --font-size-section-subtitle: 16px;
+  }
+}

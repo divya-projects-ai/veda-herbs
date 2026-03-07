@@ -39,6 +39,16 @@
 - `src/utils`
 - `src/styles`
 
+## Theme and Styling Rules
+1. Keep global theme files separate:
+   - `src/styles/tokens.css`
+   - `src/styles/theme.css`
+   - `src/styles/global.css`
+2. Define all brand colors, font sizes, spacing, and radius in CSS variables.
+3. Import global styles once in app entry (for example `src/main.tsx`).
+4. Component styles must use semantic variables (example: `var(--color-text-primary)`).
+5. Avoid hardcoded style values that block future theme updates.
+
 ## Lint/Format Tooling
 - ESLint with React + TypeScript rules.
 - Prettier for formatting.

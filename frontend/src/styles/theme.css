@@ -1,0 +1,9 @@
+:root {
+  --color-text-primary: var(--color-text-900);
+  --color-text-secondary: var(--color-text-600);
+  --color-surface-primary: var(--color-bg);
+  --color-surface-secondary: var(--color-surface);
+  --color-border-primary: var(--color-border);
+  --color-action-primary: var(--color-primary-600);
+  --color-action-primary-hover: var(--color-primary-700);
+}

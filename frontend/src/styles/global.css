@@ -1,0 +1,126 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Source Sans 3', 'Segoe UI', sans-serif;
+  font-size: var(--font-size-body);
+  line-height: var(--line-height-body);
+  color: var(--color-text-primary);
+  background: linear-gradient(180deg, var(--color-bg), var(--color-surface));
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.container {
+  width: min(1120px, 92%);
+  margin: 0 auto;
+}
+
+.site-header {
+  border-bottom: 1px solid var(--color-border-primary);
+  background: var(--color-surface-primary);
+}
+
+.nav-wrap {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--space-4) 0;
+}
+
+.brand {
+  font-size: var(--font-size-section-subtitle);
+  font-weight: 700;
+  color: var(--color-primary-700);
+}
+
+.nav-links {
+  display: flex;
+  gap: var(--space-4);
+}
+
+.page-content {
+  padding: var(--space-8) 0;
+}
+
+.page-title {
+  font-size: var(--font-size-page-title);
+  line-height: var(--line-height-title);
+  margin: 0 0 var(--space-3);
+}
+
+.page-subtitle {
+  font-size: var(--font-size-page-subtitle);
+  line-height: var(--line-height-subtitle);
+  color: var(--color-text-secondary);
+  margin: 0 0 var(--space-6);
+}
+
+.toolbar {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-3);
+  margin-bottom: var(--space-6);
+}
+
+@media (max-width: 768px) {
+  .toolbar {
+    grid-template-columns: 1fr;
+  }
+}
+
+.input {
+  width: 100%;
+  border: 1px solid var(--color-border-primary);
+  padding: var(--space-3);
+  border-radius: var(--radius-md);
+  background: var(--color-surface-primary);
+}
+
+.form {
+  display: grid;
+  gap: var(--space-3);
+  max-width: 640px;
+}
+
+.btn {
+  border: 0;
+  border-radius: var(--radius-md);
+  padding: var(--space-3) var(--space-4);
+  font-weight: 700;
+  color: var(--color-bg);
+  background: var(--color-action-primary);
+  cursor: pointer;
+}
+
+.btn:hover {
+  background: var(--color-action-primary-hover);
+}
+
+.product-grid {
+  display: grid;
+  gap: var(--space-4);
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+}
+
+.product-card {
+  border: 1px solid var(--color-border-primary);
+  border-radius: var(--radius-md);
+  padding: var(--space-4);
+  background: var(--color-surface-primary);
+}
+
+.price-old {
+  text-decoration: line-through;
+  color: var(--color-text-secondary);
+}
+
+.price-new {
+  color: var(--color-primary-700);
+  font-weight: 700;
+}

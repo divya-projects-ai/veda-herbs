@@ -7,6 +7,7 @@ This folder contains business, product, design, engineering, and setup documents
 - `docs/product/FEATURES_AND_CATEGORIES.md`
 - `docs/design/BRAND_THEME_AND_HOMEPAGE.md`
 - `docs/engineering/CODE_QUALITY_AND_INDENTATION.md`
+- `docs/engineering/UNIT_TEST_RULES.md`
 - `docs/init/INIT_REACT_NODE.md`
 - `docs/marketing/SEO_GROWTH_AND_KEYWORDS.md`
 - `docs/tasks/IMPLEMENTATION_TASKS.md`
