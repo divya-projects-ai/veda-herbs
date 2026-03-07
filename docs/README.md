@@ -13,3 +13,4 @@ This folder contains business, product, design, engineering, and setup documents
 - `docs/tasks/IMPLEMENTATION_TASKS.md`
 - `docs/content/blog-drafts/moringa-powder-benefits-draft.md`
 - `docs/content/blog-drafts/amla-powder-benefits-draft.md`
+- `docs/devops/AZURE_GODADDY_CICD_RUNBOOK.md`
